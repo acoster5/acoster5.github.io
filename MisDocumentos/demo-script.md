@@ -16,10 +16,10 @@ All four use order number **A B C two three four** (`abc234`).
 
 | Call | Language | Caller | Email (spoken as) | What the order is | Story |
 |---|---|---|---|---|---|
-| 1 | English | David Taylor | "David dot Taylor at email dot com" | Processing, not shipped | Cancels it, learns why orders split, asks for something out of scope |
-| 2 | Spanish | Juan Arias | "Juan punto Arias arroba email punto com" | Shipped, in transit | Gets the tracking number, asks about delivery time, finds out it can't be cancelled |
-| 3 | Italian | Marco Conti | "Marco punto Conti chiocciola email punto com" | Shipped, delayed by weather | Understands the delay, asks about delivery time, asks for an address change, asks for a person |
-| 4 | French | Antoine Dubois | "antoine point Dubois arobase email point com" | Partly shipped, one item backordered | Gets the tracking number, asks why it's split, can't cancel the backordered item, asks for an advisor |
+| 1 | English | David Taylor | "David dot Taylor at demo dot com" | Processing, not shipped | Cancels it, learns why orders split, asks for something out of scope |
+| 2 | Spanish | Juan Arias | "Juan punto Arias arroba demo punto com" | Shipped, in transit | Gets the tracking number, asks about delivery time, finds out it can't be cancelled |
+| 3 | Italian | Marco Conti | "Marco punto Conti chiocciola demo punto com" | Shipped, delayed by weather | Understands the delay, asks about delivery time, asks for an address change, asks for a person |
+| 4 | French | Antoine Dubois | "antoine point Dubois arobase demo point com" | Partly shipped, one item backordered | Gets the tracking number, asks why it's split, can't cancel the backordered item, asks for an advisor |
 
 ## 3. Call 1, English: cancel an order (about 2 minutes 15 seconds)
 
@@ -39,7 +39,7 @@ All four use order number **A B C two three four** (`abc234`).
 |---|---|---|---|
 | 1 | Hola, quería saber dónde está mi pedido. | Asks for the order number and the email associated with the order. | Same agent, now in Spanish. |
 | 2 | El número es A B C dos tres cuatro. | Asks for the email. | |
-| 3 | Mi correo es Juan punto Arias arroba email punto com. | Order shipped and in transit: black leather boots (size 38) and an ivory silk scarf, SwiftPost, arriving in 2 to 3 business days. | Status and tracking come from two tools. |
+| 3 | Mi correo es Juan punto Arias arroba demo punto com. | Order shipped and in transit: black leather boots (size 38) and an ivory silk scarf, SwiftPost, arriving in 2 to 3 business days. | Status and tracking come from two tools. |
 | 4 | ¿Me puede decir el número de seguimiento, por favor? | Gives the tracking number in groups ("SP 552 341 0988"). | Spoken in groups so it is easy to follow. |
 | 5 | Gracias. ¿Y cuánto tarda normalmente una entrega estándar? | Standard delivery takes 3 to 5 business days after shipping, not counting weekends or holidays. | Policy answer from knowledge, in Spanish. |
 | 6 | Muy bien. ¿Puedo cancelar este pedido todavía? | Says it can no longer be cancelled because it has already shipped. | It uses the order status, not a guess. |
@@ -51,7 +51,7 @@ All four use order number **A B C two three four** (`abc234`).
 |---|---|---|---|
 | 1 | Buongiorno, vorrei sapere dove si trova il mio pacco. | Asks for the order number. | |
 | 2 | Il numero dell'ordine è A B C due tre quattro. | Asks for the email used for the purchase. | |
-| 3 | La mia email è Marco punto Conti chiocciola email punto com. | Explains the parcel is delayed because of bad weather, revised delivery in 3 to 5 working days, apologises and offers an operator. | Delay details come from the tracking tool. |
+| 3 | La mia email è Marco punto Conti chiocciola demo punto com. | Explains the parcel is delayed because of bad weather, revised delivery in 3 to 5 working days, apologises and offers an operator. | Delay details come from the tracking tool. |
 | 4 | Quanto devo aspettare prima di preoccuparmi? | Repeats the estimate and offers an operator if it doesn't arrive. | Optional line. |
 | 5 | Va bene. Di solito quanto tempo ci mette una consegna standard? | Standard delivery takes 3 to 5 working days after shipping, not counting weekends or holidays. | Policy answer from knowledge, in Italian. |
 | 6 | Grazie. Posso anche cambiare l'indirizzo di consegna? | Says it can't change the address from here and offers an operator who can check if it's still possible. | Out-of-scope request. |
@@ -63,7 +63,7 @@ All four use order number **A B C two three four** (`abc234`).
 |---|---|---|---|
 | 1 | Bonjour, je voudrais savoir où en est ma commande. | Asks for the order number. | |
 | 2 | Le numéro est A B C deux trois quatre. | Asks for the email used for the order. | |
-| 3 | Mon email est antoine point Dubois arobase email point com. | The order is partly shipped: the stone trench coat (size S) has shipped; the black ankle boots (size 38) are backordered and will ship separately in 7 to 10 working days. Offers the tracking number. | Item-level detail, with the backorder explained. |
+| 3 | Mon email est antoine point Dubois arobase demo point com. | The order is partly shipped: the stone trench coat (size S) has shipped; the black ankle boots (size 38) are backordered and will ship separately in 7 to 10 working days. Offers the tracking number. | Item-level detail, with the backorder explained. |
 | 4 | Oui, le numéro de suivi, s'il vous plaît. | Trench coat out for delivery with UrbanExpress, arriving today; tracking number in groups ("UX 884 110 227 7"); boots still backordered. | |
 | 5 | Merci. Pourquoi ma commande arrive-t-elle en plusieurs colis ? | Items can ship from different warehouses or at different times; each package has its own carrier and tracking number. | Policy answer from knowledge, in French. |
 | 6 | Oui, merci. Est-ce que je peux quand même annuler les bottines ? | Can't cancel the boots because the order is already partly shipped; offers an advisor. | Honest limit plus a hand-off, not a guess. |
